@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,RAN021,monitor,42,19.8,Proposed
+ACT0002,RAN028,monitor,26,8.5,Complete
+ACT0003,RAN022,monitor,23,18.0,Ready
+ACT0004,RAN017,escalate,32,18.5,Ready
+ACT0005,RAN003,escalate,32,13.9,In Review
+ACT0006,RAN031,monitor,35,7.8,Proposed
+ACT0007,RAN017,prioritize,22,11.1,In Review
+ACT0008,RAN025,escalate,39,19.2,Proposed
+ACT0009,RAN006,escalate,16,13.9,Ready
+ACT0010,RAN003,document,19,7.2,Proposed
+ACT0011,RAN005,prioritize,24,5.1,Ready
+ACT0012,RAN034,validate,14,8.5,Proposed
+ACT0013,RAN020,validate,3,11.6,Complete
+ACT0014,RAN021,validate,25,2.9,Complete
+ACT0015,RAN031,document,37,8.0,Complete
+ACT0016,RAN008,prioritize,5,16.8,Ready
+ACT0017,RAN013,automate,2,19.4,Complete
+ACT0018,RAN024,monitor,12,16.7,In Review
+ACT0019,RAN020,escalate,25,3.0,In Review
+ACT0020,RAN021,escalate,37,19.2,Ready
+ACT0021,RAN006,automate,39,5.1,Proposed
+ACT0022,RAN019,automate,40,10.9,Proposed
+ACT0023,RAN024,document,44,11.8,Ready
+ACT0024,RAN029,automate,43,9.5,Ready
+ACT0025,RAN010,document,4,12.2,Ready
+ACT0026,RAN016,prioritize,25,5.3,Proposed
+ACT0027,RAN028,automate,32,15.9,Proposed
+ACT0028,RAN032,validate,42,20.6,Ready
+ACT0029,RAN017,automate,29,20.9,Proposed
+ACT0030,RAN020,automate,33,20.7,In Review
+ACT0031,RAN017,prioritize,28,9.8,Proposed
+ACT0032,RAN005,monitor,5,3.4,Proposed
+ACT0033,RAN036,monitor,41,14.1,Proposed
+ACT0034,RAN002,document,28,10.5,Ready
+ACT0035,RAN002,escalate,34,2.7,Ready
+ACT0036,RAN022,prioritize,8,15.0,Ready
+ACT0037,RAN026,document,22,12.9,Complete
+ACT0038,RAN028,prioritize,25,10.7,Complete
+ACT0039,RAN029,monitor,28,13.4,Proposed
+ACT0040,RAN031,automate,28,4.0,Proposed
+ACT0041,RAN008,prioritize,43,7.4,Ready
+ACT0042,RAN015,validate,11,19.9,Complete
+ACT0043,RAN029,validate,23,16.4,Proposed
+ACT0044,RAN023,escalate,2,3.5,Ready
+ACT0045,RAN011,document,6,19.6,Complete
+ACT0046,RAN016,monitor,20,4.4,Complete
+ACT0047,RAN035,automate,3,5.7,Proposed
+ACT0048,RAN027,escalate,22,9.6,In Review
+ACT0049,RAN005,validate,24,15.6,Complete
+ACT0050,RAN011,escalate,25,14.3,Complete
+ACT0051,RAN017,document,19,13.9,Ready
+ACT0052,RAN009,prioritize,3,16.2,Proposed
+ACT0053,RAN017,automate,42,3.2,Complete
+ACT0054,RAN022,prioritize,31,23.2,Ready
+ACT0055,RAN007,automate,3,20.9,Proposed
+ACT0056,RAN027,prioritize,42,21.7,Ready
+ACT0057,RAN021,monitor,42,20.1,Ready
+ACT0058,RAN034,validate,40,17.2,Proposed
+ACT0059,RAN006,validate,32,19.6,Complete
+ACT0060,RAN009,validate,37,5.0,Ready
+ACT0061,RAN017,validate,26,9.2,Ready
+ACT0062,RAN007,escalate,3,23.6,Ready
+ACT0063,RAN007,monitor,21,6.9,In Review
+ACT0064,RAN013,escalate,28,7.2,Ready
+ACT0065,RAN022,prioritize,25,21.8,Proposed
+ACT0066,RAN025,document,40,19.4,Complete
+ACT0067,RAN031,escalate,34,4.2,Ready
+ACT0068,RAN009,validate,13,18.1,Proposed
+ACT0069,RAN036,prioritize,17,9.0,In Review
+ACT0070,RAN028,validate,12,18.1,Ready
+ACT0071,RAN029,document,26,17.5,Ready
+ACT0072,RAN027,escalate,13,11.7,Proposed
+ACT0073,RAN006,prioritize,7,5.0,In Review
+ACT0074,RAN030,document,11,19.9,In Review
+ACT0075,RAN029,document,31,7.3,Complete
+ACT0076,RAN034,monitor,28,19.8,Complete
+ACT0077,RAN032,monitor,25,17.8,Proposed
+ACT0078,RAN029,monitor,24,3.7,Proposed
+ACT0079,RAN013,escalate,5,11.6,Proposed
+ACT0080,RAN014,validate,38,2.9,Proposed
+ACT0081,RAN015,automate,18,23.3,In Review
+ACT0082,RAN010,prioritize,39,8.3,Complete
+ACT0083,RAN015,monitor,16,18.4,Proposed
+ACT0084,RAN022,monitor,40,12.5,Proposed
+ACT0085,RAN003,automate,32,5.8,Complete
+ACT0086,RAN020,validate,18,8.6,Complete
+ACT0087,RAN029,validate,22,4.5,Ready
+ACT0088,RAN002,automate,28,19.5,In Review
+ACT0089,RAN034,monitor,18,12.2,Proposed
+ACT0090,RAN019,document,11,19.7,Complete
+ACT0091,RAN006,document,25,14.3,Proposed
+ACT0092,RAN015,document,12,23.9,Complete
+ACT0093,RAN004,document,15,19.3,In Review
+ACT0094,RAN010,automate,40,12.8,Ready
+ACT0095,RAN026,validate,37,23.2,In Review
+ACT0096,RAN027,escalate,9,7.0,Complete
+ACT0097,RAN026,document,21,10.3,Complete
+ACT0098,RAN020,validate,13,21.0,Proposed
+ACT0099,RAN006,escalate,36,19.6,In Review
+ACT0100,RAN003,monitor,8,22.9,Ready
+ACT0101,RAN020,monitor,34,6.2,In Review
+ACT0102,RAN019,document,40,8.3,Proposed
+ACT0103,RAN006,document,33,19.1,Proposed
+ACT0104,RAN031,prioritize,32,23.4,Proposed
+ACT0105,RAN002,document,8,18.0,In Review
+ACT0106,RAN030,prioritize,34,23.2,Ready
+ACT0107,RAN026,validate,6,14.0,Complete
+ACT0108,RAN009,automate,5,8.8,Complete
+ACT0109,RAN009,monitor,27,6.2,Proposed
+ACT0110,RAN012,validate,15,21.5,Complete
+ACT0111,RAN005,monitor,28,23.7,Proposed
+ACT0112,RAN004,prioritize,11,23.7,Ready
+ACT0113,RAN002,monitor,40,23.7,In Review
+ACT0114,RAN013,automate,36,3.2,Ready
+ACT0115,RAN016,monitor,8,17.8,Ready
+ACT0116,RAN013,escalate,43,6.6,Complete
+ACT0117,RAN014,automate,17,22.8,Proposed
+ACT0118,RAN019,monitor,20,11.0,Ready
+ACT0119,RAN008,escalate,17,20.3,Complete
+ACT0120,RAN031,prioritize,34,12.7,In Review
+ACT0121,RAN005,automate,30,19.5,In Review
+ACT0122,RAN030,document,38,8.8,In Review
+ACT0123,RAN019,escalate,42,2.3,In Review
+ACT0124,RAN003,escalate,34,15.9,Proposed
+ACT0125,RAN008,validate,7,18.5,Ready
+ACT0126,RAN009,automate,22,14.0,Complete
+ACT0127,RAN020,validate,12,14.1,Complete
+ACT0128,RAN007,validate,41,19.4,Complete
+ACT0129,RAN009,prioritize,7,7.8,Complete
+ACT0130,RAN027,automate,24,5.4,Complete
+ACT0131,RAN017,validate,30,21.5,Complete
+ACT0132,RAN013,escalate,7,20.8,In Review
+ACT0133,RAN033,monitor,8,9.2,Ready
+ACT0134,RAN011,automate,37,13.7,Proposed
+ACT0135,RAN006,monitor,12,16.9,Proposed
+ACT0136,RAN015,document,10,22.1,Proposed
+ACT0137,RAN003,monitor,36,19.8,Ready
+ACT0138,RAN025,prioritize,37,16.7,Complete
+ACT0139,RAN032,escalate,29,15.5,Complete
+ACT0140,RAN036,monitor,4,17.2,Proposed
+ACT0141,RAN026,escalate,5,18.4,Ready
+ACT0142,RAN027,document,42,11.6,Ready
+ACT0143,RAN022,monitor,24,10.0,In Review
+ACT0144,RAN005,monitor,22,23.5,In Review
+ACT0145,RAN022,monitor,12,15.1,Ready
+ACT0146,RAN024,document,43,8.0,Complete
+ACT0147,RAN034,prioritize,5,11.2,Ready
+ACT0148,RAN025,automate,36,15.3,Proposed
+ACT0149,RAN024,validate,6,20.6,Ready
+ACT0150,RAN016,document,24,18.3,Ready
+ACT0151,RAN027,monitor,17,19.2,In Review
+ACT0152,RAN035,document,27,12.3,Ready
+ACT0153,RAN009,monitor,21,12.7,Complete
+ACT0154,RAN015,validate,35,17.8,In Review
+ACT0155,RAN028,document,28,16.2,Proposed
+ACT0156,RAN031,monitor,27,14.9,Complete
+ACT0157,RAN008,monitor,36,7.5,Proposed
+ACT0158,RAN025,escalate,24,7.9,Complete
+ACT0159,RAN007,document,16,15.2,Proposed
+ACT0160,RAN028,monitor,43,8.1,Proposed
+ACT0161,RAN032,escalate,36,15.3,In Review
+ACT0162,RAN031,document,27,11.2,Ready
+ACT0163,RAN020,document,26,2.1,Ready
+ACT0164,RAN029,document,26,21.0,Proposed
+ACT0165,RAN021,escalate,4,22.8,Complete
+ACT0166,RAN002,validate,29,10.6,Complete
+ACT0167,RAN024,escalate,37,12.9,Ready
+ACT0168,RAN014,escalate,17,14.3,Proposed
+ACT0169,RAN021,escalate,9,11.6,Complete
+ACT0170,RAN024,monitor,36,3.3,Complete
+ACT0171,RAN018,monitor,13,21.2,Ready
+ACT0172,RAN021,validate,35,10.8,Proposed
+ACT0173,RAN005,prioritize,15,11.2,Ready
+ACT0174,RAN036,document,19,14.6,Ready
+ACT0175,RAN001,document,35,18.4,Ready
+ACT0176,RAN036,escalate,20,10.9,In Review
+ACT0177,RAN014,automate,15,12.4,Complete
+ACT0178,RAN025,monitor,44,14.0,Ready
+ACT0179,RAN022,monitor,37,17.1,Ready
+ACT0180,RAN014,prioritize,8,7.8,Complete
+ACT0181,RAN004,document,14,9.5,Proposed
+ACT0182,RAN028,document,27,6.2,Proposed
+ACT0183,RAN010,document,39,21.2,Ready
+ACT0184,RAN003,escalate,31,9.4,In Review
+ACT0185,RAN019,validate,32,12.3,Proposed
+ACT0186,RAN024,automate,20,7.7,In Review
+ACT0187,RAN009,validate,8,9.4,In Review
+ACT0188,RAN017,validate,25,17.9,Complete
+ACT0189,RAN030,document,36,20.3,In Review
+ACT0190,RAN013,automate,29,18.2,In Review
+ACT0191,RAN008,escalate,4,10.1,Ready
+ACT0192,RAN034,monitor,17,15.2,Ready
+ACT0193,RAN036,automate,30,6.9,Proposed
+ACT0194,RAN031,validate,16,15.6,Proposed
+ACT0195,RAN020,monitor,10,17.3,Ready
+ACT0196,RAN024,prioritize,6,7.3,Proposed
+ACT0197,RAN002,escalate,6,8.4,In Review
+ACT0198,RAN014,validate,9,7.3,Ready
+ACT0199,RAN003,validate,4,12.1,In Review
+ACT0200,RAN021,escalate,13,8.2,Ready
+ACT0201,RAN007,prioritize,29,22.2,Complete
+ACT0202,RAN031,prioritize,31,22.9,In Review
+ACT0203,RAN022,automate,36,5.4,Complete
+ACT0204,RAN017,validate,10,6.9,Complete
+ACT0205,RAN026,validate,14,18.9,Proposed
+ACT0206,RAN005,monitor,18,4.1,Complete
+ACT0207,RAN030,prioritize,30,23.1,Complete
+ACT0208,RAN016,automate,35,6.8,Proposed
+ACT0209,RAN011,escalate,40,3.4,In Review
+ACT0210,RAN012,document,24,17.0,Complete
+ACT0211,RAN018,monitor,27,7.5,Ready
+ACT0212,RAN025,escalate,39,15.2,Complete
+ACT0213,RAN034,validate,15,22.5,Ready
+ACT0214,RAN026,monitor,40,4.6,Proposed
+ACT0215,RAN011,escalate,4,5.2,In Review
+ACT0216,RAN021,escalate,4,18.5,Ready
+ACT0217,RAN015,validate,35,22.8,Proposed
+ACT0218,RAN033,escalate,33,20.8,Ready
+ACT0219,RAN005,automate,7,9.7,Complete
+ACT0220,RAN021,validate,8,7.0,Ready
