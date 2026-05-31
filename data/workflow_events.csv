@@ -1,0 +1,145 @@
+event_id,franchise_id,week,stage,severity,exception_type,manual_hours_blocked,estimated_revenue_blocked
+EV-FR-001-01,FR-001,2026-W13,Research validation,Low,Methodology field drift,6.4,0
+EV-FR-001-02,FR-001,2026-W14,Research validation,Medium,Manual spreadsheet reconciliation,11.8,56276
+EV-FR-001-03,FR-001,2026-W15,Nomination intake,Low,Rights approval pending,5.6,0
+EV-FR-001-04,FR-001,2026-W16,Research validation,Medium,Inconsistent entity matching,17.1,51566
+EV-FR-001-05,FR-001,2026-W17,Commercial packaging,Low,Missing source provenance,4.7,0
+EV-FR-001-06,FR-001,2026-W18,Structured data publish,Low,Methodology field drift,3.4,0
+EV-FR-001-07,FR-001,2026-W19,Methodology scoring,Low,Manual spreadsheet reconciliation,4.3,0
+EV-FR-001-08,FR-001,2026-W20,Methodology scoring,High,Methodology field drift,36.4,61701
+EV-FR-001-09,FR-001,2026-W21,Nomination intake,High,Late stakeholder feedback,33.9,144831
+EV-FR-001-10,FR-001,2026-W22,Nomination intake,Low,Methodology field drift,4.5,0
+EV-FR-001-11,FR-001,2026-W23,Structured data publish,Low,Inconsistent entity matching,4.7,0
+EV-FR-001-12,FR-001,2026-W24,Methodology scoring,Low,Methodology field drift,5.2,0
+EV-FR-002-01,FR-002,2026-W13,Methodology scoring,Low,Inconsistent entity matching,4.2,0
+EV-FR-002-02,FR-002,2026-W14,Methodology scoring,Medium,Late stakeholder feedback,13.2,20458
+EV-FR-002-03,FR-002,2026-W15,Methodology scoring,Low,Late stakeholder feedback,4.2,0
+EV-FR-002-04,FR-002,2026-W16,Research validation,Low,Missing source provenance,5.0,0
+EV-FR-002-05,FR-002,2026-W17,Nomination intake,Medium,Inconsistent entity matching,8.4,33333
+EV-FR-002-06,FR-002,2026-W18,Nomination intake,Medium,Rights approval pending,13.4,32045
+EV-FR-002-07,FR-002,2026-W19,Methodology scoring,Low,Methodology field drift,4.8,0
+EV-FR-002-08,FR-002,2026-W20,Editorial review,Medium,Late stakeholder feedback,11.9,43855
+EV-FR-002-09,FR-002,2026-W21,Methodology scoring,Medium,Late stakeholder feedback,9.0,20367
+EV-FR-002-10,FR-002,2026-W22,Nomination intake,Medium,Methodology field drift,13.8,21678
+EV-FR-002-11,FR-002,2026-W23,Editorial review,Low,Late stakeholder feedback,6.2,0
+EV-FR-002-12,FR-002,2026-W24,Nomination intake,Low,Inconsistent entity matching,5.3,0
+EV-FR-003-01,FR-003,2026-W13,Methodology scoring,Medium,Inconsistent entity matching,16.9,51831
+EV-FR-003-02,FR-003,2026-W14,Structured data publish,Medium,Manual spreadsheet reconciliation,9.7,16332
+EV-FR-003-03,FR-003,2026-W15,Research validation,Low,Missing source provenance,6.1,0
+EV-FR-003-04,FR-003,2026-W16,Editorial review,High,Late stakeholder feedback,19.0,48753
+EV-FR-003-05,FR-003,2026-W17,Structured data publish,Low,Rights approval pending,3.5,0
+EV-FR-003-06,FR-003,2026-W18,Methodology scoring,Low,Inconsistent entity matching,3.9,0
+EV-FR-003-07,FR-003,2026-W19,Structured data publish,Low,Rights approval pending,5.9,0
+EV-FR-003-08,FR-003,2026-W20,Nomination intake,Medium,Missing source provenance,13.3,19240
+EV-FR-003-09,FR-003,2026-W21,Commercial packaging,High,Inconsistent entity matching,20.6,57795
+EV-FR-003-10,FR-003,2026-W22,Structured data publish,High,Manual spreadsheet reconciliation,20.6,29051
+EV-FR-003-11,FR-003,2026-W23,Research validation,Medium,Methodology field drift,12.5,32810
+EV-FR-003-12,FR-003,2026-W24,Commercial packaging,Medium,Late stakeholder feedback,15.2,28131
+EV-FR-004-01,FR-004,2026-W13,Research validation,Low,Missing source provenance,5.6,0
+EV-FR-004-02,FR-004,2026-W14,Editorial review,Low,Rights approval pending,5.0,0
+EV-FR-004-03,FR-004,2026-W15,Commercial packaging,Medium,Inconsistent entity matching,8.3,25650
+EV-FR-004-04,FR-004,2026-W16,Nomination intake,Low,Manual spreadsheet reconciliation,6.1,0
+EV-FR-004-05,FR-004,2026-W17,Nomination intake,High,Rights approval pending,22.4,75259
+EV-FR-004-06,FR-004,2026-W18,Nomination intake,Medium,Late stakeholder feedback,13.6,33936
+EV-FR-004-07,FR-004,2026-W19,Research validation,Medium,Methodology field drift,10.2,27969
+EV-FR-004-08,FR-004,2026-W20,Editorial review,Medium,Missing source provenance,17.4,76913
+EV-FR-004-09,FR-004,2026-W21,Methodology scoring,High,Inconsistent entity matching,39.5,68718
+EV-FR-004-10,FR-004,2026-W22,Methodology scoring,Low,Missing source provenance,4.1,0
+EV-FR-004-11,FR-004,2026-W23,Structured data publish,Low,Rights approval pending,3.4,0
+EV-FR-004-12,FR-004,2026-W24,Editorial review,Medium,Missing source provenance,18.0,63802
+EV-FR-005-01,FR-005,2026-W13,Editorial review,Medium,Inconsistent entity matching,17.4,33810
+EV-FR-005-02,FR-005,2026-W14,Research validation,High,Late stakeholder feedback,33.7,71238
+EV-FR-005-03,FR-005,2026-W15,Methodology scoring,Medium,Late stakeholder feedback,9.8,36167
+EV-FR-005-04,FR-005,2026-W16,Methodology scoring,Low,Missing source provenance,6.3,0
+EV-FR-005-05,FR-005,2026-W17,Nomination intake,Low,Missing source provenance,3.9,0
+EV-FR-005-06,FR-005,2026-W18,Research validation,Low,Inconsistent entity matching,6.5,0
+EV-FR-005-07,FR-005,2026-W19,Editorial review,Medium,Missing source provenance,12.2,19933
+EV-FR-005-08,FR-005,2026-W20,Commercial packaging,Medium,Late stakeholder feedback,9.3,16002
+EV-FR-005-09,FR-005,2026-W21,Methodology scoring,Low,Late stakeholder feedback,3.3,0
+EV-FR-005-10,FR-005,2026-W22,Research validation,High,Late stakeholder feedback,39.0,67602
+EV-FR-005-11,FR-005,2026-W23,Research validation,Low,Rights approval pending,3.2,0
+EV-FR-005-12,FR-005,2026-W24,Structured data publish,Low,Inconsistent entity matching,5.2,0
+EV-FR-006-01,FR-006,2026-W13,Commercial packaging,Low,Inconsistent entity matching,3.4,0
+EV-FR-006-02,FR-006,2026-W14,Structured data publish,Low,Late stakeholder feedback,5.6,0
+EV-FR-006-03,FR-006,2026-W15,Structured data publish,Low,Methodology field drift,5.3,0
+EV-FR-006-04,FR-006,2026-W16,Structured data publish,Low,Missing source provenance,5.8,0
+EV-FR-006-05,FR-006,2026-W17,Research validation,Low,Inconsistent entity matching,4.6,0
+EV-FR-006-06,FR-006,2026-W18,Structured data publish,Medium,Inconsistent entity matching,10.9,41357
+EV-FR-006-07,FR-006,2026-W19,Research validation,Medium,Missing source provenance,11.9,26950
+EV-FR-006-08,FR-006,2026-W20,Commercial packaging,Low,Manual spreadsheet reconciliation,5.2,0
+EV-FR-006-09,FR-006,2026-W21,Editorial review,High,Late stakeholder feedback,24.4,37129
+EV-FR-006-10,FR-006,2026-W22,Nomination intake,High,Manual spreadsheet reconciliation,22.9,40324
+EV-FR-006-11,FR-006,2026-W23,Research validation,Medium,Missing source provenance,12.3,53546
+EV-FR-006-12,FR-006,2026-W24,Research validation,Medium,Missing source provenance,10.4,36795
+EV-FR-007-01,FR-007,2026-W13,Methodology scoring,Medium,Methodology field drift,14.9,64498
+EV-FR-007-02,FR-007,2026-W14,Editorial review,Low,Methodology field drift,3.1,0
+EV-FR-007-03,FR-007,2026-W15,Commercial packaging,Medium,Late stakeholder feedback,14.6,27070
+EV-FR-007-04,FR-007,2026-W16,Methodology scoring,Medium,Rights approval pending,11.1,39864
+EV-FR-007-05,FR-007,2026-W17,Nomination intake,Low,Methodology field drift,6.4,0
+EV-FR-007-06,FR-007,2026-W18,Editorial review,Low,Manual spreadsheet reconciliation,5.0,0
+EV-FR-007-07,FR-007,2026-W19,Methodology scoring,Low,Manual spreadsheet reconciliation,3.9,0
+EV-FR-007-08,FR-007,2026-W20,Structured data publish,Medium,Methodology field drift,11.1,31262
+EV-FR-007-09,FR-007,2026-W21,Research validation,Medium,Inconsistent entity matching,17.1,66538
+EV-FR-007-10,FR-007,2026-W22,Editorial review,Low,Rights approval pending,5.3,0
+EV-FR-007-11,FR-007,2026-W23,Research validation,Medium,Inconsistent entity matching,15.5,54518
+EV-FR-007-12,FR-007,2026-W24,Structured data publish,Low,Manual spreadsheet reconciliation,3.0,0
+EV-FR-008-01,FR-008,2026-W13,Methodology scoring,Medium,Rights approval pending,12.5,57770
+EV-FR-008-02,FR-008,2026-W14,Research validation,Medium,Methodology field drift,12.9,31727
+EV-FR-008-03,FR-008,2026-W15,Editorial review,High,Manual spreadsheet reconciliation,36.4,168145
+EV-FR-008-04,FR-008,2026-W16,Research validation,Medium,Rights approval pending,15.0,48032
+EV-FR-008-05,FR-008,2026-W17,Research validation,High,Methodology field drift,27.2,117949
+EV-FR-008-06,FR-008,2026-W18,Methodology scoring,Medium,Manual spreadsheet reconciliation,11.0,45990
+EV-FR-008-07,FR-008,2026-W19,Methodology scoring,Medium,Rights approval pending,13.0,57649
+EV-FR-008-08,FR-008,2026-W20,Methodology scoring,Low,Manual spreadsheet reconciliation,6.1,0
+EV-FR-008-09,FR-008,2026-W21,Research validation,Low,Rights approval pending,5.2,0
+EV-FR-008-10,FR-008,2026-W22,Methodology scoring,Low,Methodology field drift,4.5,0
+EV-FR-008-11,FR-008,2026-W23,Research validation,Low,Rights approval pending,4.0,0
+EV-FR-008-12,FR-008,2026-W24,Nomination intake,Low,Inconsistent entity matching,4.3,0
+EV-FR-009-01,FR-009,2026-W13,Editorial review,Low,Rights approval pending,4.3,0
+EV-FR-009-02,FR-009,2026-W14,Methodology scoring,Low,Manual spreadsheet reconciliation,6.0,0
+EV-FR-009-03,FR-009,2026-W15,Commercial packaging,Medium,Rights approval pending,15.0,55166
+EV-FR-009-04,FR-009,2026-W16,Research validation,Low,Manual spreadsheet reconciliation,4.1,0
+EV-FR-009-05,FR-009,2026-W17,Structured data publish,High,Rights approval pending,26.4,89198
+EV-FR-009-06,FR-009,2026-W18,Structured data publish,High,Manual spreadsheet reconciliation,27.9,58012
+EV-FR-009-07,FR-009,2026-W19,Nomination intake,Low,Manual spreadsheet reconciliation,5.4,0
+EV-FR-009-08,FR-009,2026-W20,Editorial review,High,Rights approval pending,37.8,151851
+EV-FR-009-09,FR-009,2026-W21,Nomination intake,Low,Missing source provenance,4.9,0
+EV-FR-009-10,FR-009,2026-W22,Nomination intake,Low,Inconsistent entity matching,6.1,0
+EV-FR-009-11,FR-009,2026-W23,Nomination intake,Low,Late stakeholder feedback,3.6,0
+EV-FR-009-12,FR-009,2026-W24,Research validation,High,Manual spreadsheet reconciliation,23.1,90931
+EV-FR-010-01,FR-010,2026-W13,Research validation,Low,Rights approval pending,2.9,0
+EV-FR-010-02,FR-010,2026-W14,Nomination intake,High,Methodology field drift,21.9,39133
+EV-FR-010-03,FR-010,2026-W15,Nomination intake,Low,Missing source provenance,3.7,0
+EV-FR-010-04,FR-010,2026-W16,Editorial review,Low,Missing source provenance,4.6,0
+EV-FR-010-05,FR-010,2026-W17,Methodology scoring,Low,Late stakeholder feedback,5.5,0
+EV-FR-010-06,FR-010,2026-W18,Nomination intake,Medium,Inconsistent entity matching,15.5,29988
+EV-FR-010-07,FR-010,2026-W19,Commercial packaging,Low,Late stakeholder feedback,2.9,0
+EV-FR-010-08,FR-010,2026-W20,Methodology scoring,High,Inconsistent entity matching,25.4,116753
+EV-FR-010-09,FR-010,2026-W21,Nomination intake,Medium,Late stakeholder feedback,14.3,27084
+EV-FR-010-10,FR-010,2026-W22,Structured data publish,Medium,Missing source provenance,9.0,42597
+EV-FR-010-11,FR-010,2026-W23,Research validation,Low,Rights approval pending,4.2,0
+EV-FR-010-12,FR-010,2026-W24,Editorial review,Low,Manual spreadsheet reconciliation,4.4,0
+EV-FR-011-01,FR-011,2026-W13,Nomination intake,High,Methodology field drift,31.3,108142
+EV-FR-011-02,FR-011,2026-W14,Nomination intake,Low,Methodology field drift,4.8,0
+EV-FR-011-03,FR-011,2026-W15,Research validation,Medium,Manual spreadsheet reconciliation,13.3,33890
+EV-FR-011-04,FR-011,2026-W16,Structured data publish,Medium,Missing source provenance,11.1,21344
+EV-FR-011-05,FR-011,2026-W17,Research validation,Medium,Methodology field drift,15.5,43012
+EV-FR-011-06,FR-011,2026-W18,Research validation,Low,Inconsistent entity matching,6.0,0
+EV-FR-011-07,FR-011,2026-W19,Methodology scoring,Low,Late stakeholder feedback,3.8,0
+EV-FR-011-08,FR-011,2026-W20,Structured data publish,Medium,Inconsistent entity matching,10.6,13829
+EV-FR-011-09,FR-011,2026-W21,Nomination intake,Medium,Methodology field drift,12.8,41852
+EV-FR-011-10,FR-011,2026-W22,Methodology scoring,Medium,Late stakeholder feedback,12.4,16409
+EV-FR-011-11,FR-011,2026-W23,Research validation,Medium,Manual spreadsheet reconciliation,10.9,30583
+EV-FR-011-12,FR-011,2026-W24,Methodology scoring,Low,Rights approval pending,6.6,0
+EV-FR-012-01,FR-012,2026-W13,Research validation,Medium,Missing source provenance,10.5,21787
+EV-FR-012-02,FR-012,2026-W14,Editorial review,Low,Methodology field drift,5.6,0
+EV-FR-012-03,FR-012,2026-W15,Research validation,Low,Methodology field drift,4.6,0
+EV-FR-012-04,FR-012,2026-W16,Methodology scoring,Medium,Inconsistent entity matching,13.9,57340
+EV-FR-012-05,FR-012,2026-W17,Research validation,Low,Methodology field drift,3.9,0
+EV-FR-012-06,FR-012,2026-W18,Methodology scoring,Low,Rights approval pending,6.5,0
+EV-FR-012-07,FR-012,2026-W19,Research validation,High,Missing source provenance,31.3,109076
+EV-FR-012-08,FR-012,2026-W20,Structured data publish,Medium,Inconsistent entity matching,12.6,32843
+EV-FR-012-09,FR-012,2026-W21,Commercial packaging,Low,Missing source provenance,6.1,0
+EV-FR-012-10,FR-012,2026-W22,Structured data publish,Low,Methodology field drift,3.1,0
+EV-FR-012-11,FR-012,2026-W23,Editorial review,Low,Late stakeholder feedback,5.9,0
+EV-FR-012-12,FR-012,2026-W24,Nomination intake,Low,Manual spreadsheet reconciliation,4.9,0

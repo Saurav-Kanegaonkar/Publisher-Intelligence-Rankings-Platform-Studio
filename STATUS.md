@@ -1,7 +1,7 @@
 # Status
 
-- Project: Publisher Intelligence Rankings Platform Studio
-- GitHub: https://github.com/Saurav-Kanegaonkar/Publisher-Intelligence-Rankings-Platform-Studio
-- Status: complete
-- Resume Link Ready: Yes
-- Last update: Created to locked pipeline standards with multiple data sources, analysis artifacts, scripts, screenshot, and distinct artifact framing.
+- Status: upgraded through the Portfolio Artifact Upgrade Workflow.
+- Artifact type: Product strategy and PRD-style platform studio.
+- Surfaces: roadmap command center, data and methodology operations, commercial packaging lab.
+- Data: synthetic, generated and documented.
+- Last updated: 2026-05-31.

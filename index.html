@@ -6,24 +6,80 @@
   <title>Publisher Intelligence Rankings Platform Studio</title>
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body class="ai-discovery" style="--accent:#a16207;--bg:#fff7ed">
-  <main class="ai-shell">
-    <header class="ai-hero">
-      <p>AI product discovery studio</p>
-      <h1>Publisher Intelligence Rankings Platform Studio</h1>
-      <span>Blends interview evidence, community feedback, product telemetry, competitive research, and prompt-test notes into PRD-ready choices.</span>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Product strategy artifact</p>
+        <h1>Publisher Intelligence Rankings Platform Studio</h1>
+        <p class="hero-copy">A PM workbench for scaling rankings into structured intelligence products, trusted methodology operations, and revenue-ready commercial packages.</p>
+      </div>
+      <section class="hero-panel" aria-label="Portfolio summary">
+        <dl id="summaryGrid"></dl>
+      </section>
     </header>
-    <section class="prd-grid">
-      <article class="memo"><b>01</b><h2>User Pull</h2><p>Power users want faster ideation, but community threads show low tolerance for black-box creative controls.</p></article>
-      <article class="memo"><b>02</b><h2>Edge Cases</h2><p>Prompt ambiguity, asset ownership, and revision memory are the highest-risk requirements before launch.</p></article>
-      <article class="memo"><b>03</b><h2>Roadmap Bet</h2><p>Ship a narrow feedback loop around saved prompts before expanding into a broader creative workflow suite.</p></article>
+
+    <nav class="tabs" aria-label="Artifact surfaces">
+      <button class="tab active" type="button" data-view="roadmap">Roadmap</button>
+      <button class="tab" type="button" data-view="ops">Data Ops</button>
+      <button class="tab" type="button" data-view="commercial">Commercial</button>
+    </nav>
+
+    <section class="surface active" id="roadmapSurface" aria-label="Product roadmap command center">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Surface 01</p>
+          <h2>Product Roadmap Command Center</h2>
+        </div>
+        <p>Prioritize platform bets by demand, readiness, trust, workflow friction, and package potential.</p>
+      </div>
+      <div class="roadmap-layout">
+        <section class="queue-panel">
+          <h3>Roadmap priority queue</h3>
+          <div id="roadmapQueue"></div>
+        </section>
+        <section class="decision-panel">
+          <h3>PM decision brief</h3>
+          <div id="decisionBrief"></div>
+        </section>
+      </div>
     </section>
-    <section class="experiment-wall">
-      <h2>Launch Readout</h2>
-      <div><span>Activation lift</span><strong>+20%</strong></div>
-      <div><span>Escalation risk</span><strong>-21%</strong></div>
-      <div><span>Research hours</span><strong>-18</strong></div>
+
+    <section class="surface" id="opsSurface" aria-label="Data and methodology operations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Surface 02</p>
+          <h2>Data And Methodology Operations</h2>
+        </div>
+        <p>Translate research workflows into canonical data, methodology controls, and human-in-the-loop AI review.</p>
+      </div>
+      <div class="ops-grid">
+        <section>
+          <h3>Release blockers</h3>
+          <div id="methodologyQueue"></div>
+        </section>
+        <section>
+          <h3>AI review queue</h3>
+          <div id="aiReviewQueue"></div>
+        </section>
+        <section class="wide">
+          <h3>Workflow bottlenecks</h3>
+          <div id="workflowBottlenecks"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="surface" id="commercialSurface" aria-label="Commercial packaging lab">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Surface 03</p>
+          <h2>Commercial Packaging Lab</h2>
+        </div>
+        <p>Turn platform capabilities into subscription, enterprise, licensing, and data-product offers Sales can package.</p>
+      </div>
+      <div class="package-grid" id="packageGrid"></div>
     </section>
   </main>
+  <script src="src/app.js" type="module"></script>
 </body>
 </html>

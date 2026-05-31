@@ -1,0 +1,181 @@
+case_id,franchise_id,input_type,actual_label,predicted_label,confidence_pct,needs_human_review,failure_mode
+CLS-001,FR-003,Public profile,Institution,Institution,74.3,No,None
+CLS-002,FR-001,Research note,Creator,Creator,80.3,No,None
+CLS-003,FR-003,Nomination form,Founder,Founder,66.1,Yes,Weak source text
+CLS-004,FR-010,Research note,Founder,Founder,70.3,Yes,Category overlap
+CLS-005,FR-001,Public profile,Investor,Investor,61.2,Yes,Category overlap
+CLS-006,FR-004,Editorial spreadsheet,Creator,Creator,71.2,Yes,Category overlap
+CLS-007,FR-003,Editorial spreadsheet,Founder,Founder,90.7,No,None
+CLS-008,FR-002,Company database,Institution,Institution,90.5,No,None
+CLS-009,FR-009,Public profile,Founder,Institution,55.3,Yes,Duplicate entity
+CLS-010,FR-007,Nomination form,Executive,Executive,68.0,Yes,Weak source text
+CLS-011,FR-008,Nomination form,Institution,Institution,85.4,No,None
+CLS-012,FR-005,Public profile,Founder,Founder,75.7,No,None
+CLS-013,FR-004,Editorial spreadsheet,Creator,Company,59.3,Yes,Ambiguous role
+CLS-014,FR-011,Nomination form,Company,Company,84.4,No,None
+CLS-015,FR-009,Nomination form,Creator,Company,42.4,Yes,Category overlap
+CLS-016,FR-006,Editorial spreadsheet,Creator,Creator,95.6,No,None
+CLS-017,FR-012,Company database,Creator,Creator,63.4,Yes,Duplicate entity
+CLS-018,FR-003,Nomination form,Executive,Executive,96.7,No,None
+CLS-019,FR-006,Public profile,Creator,Creator,76.3,No,None
+CLS-020,FR-006,Company database,Executive,Executive,82.8,No,None
+CLS-021,FR-007,Nomination form,Creator,Creator,64.9,Yes,Category overlap
+CLS-022,FR-010,Company database,Founder,Founder,93.8,No,None
+CLS-023,FR-010,Editorial spreadsheet,Institution,Institution,82.1,No,None
+CLS-024,FR-007,Public profile,Creator,Creator,83.4,No,None
+CLS-025,FR-009,Nomination form,Institution,Institution,80.4,No,None
+CLS-026,FR-003,Editorial spreadsheet,Executive,Executive,77.8,No,None
+CLS-027,FR-003,Editorial spreadsheet,Institution,Institution,79.0,No,None
+CLS-028,FR-006,Nomination form,Investor,Investor,66.9,Yes,Weak source text
+CLS-029,FR-005,Research note,Institution,Institution,72.8,No,None
+CLS-030,FR-002,Public profile,Founder,Founder,95.7,No,None
+CLS-031,FR-012,Public profile,Executive,Executive,85.8,No,None
+CLS-032,FR-009,Public profile,Founder,Founder,85.3,No,None
+CLS-033,FR-009,Nomination form,Company,Company,72.8,No,None
+CLS-034,FR-005,Research note,Investor,Investor,80.2,No,None
+CLS-035,FR-009,Nomination form,Institution,Institution,92.1,No,None
+CLS-036,FR-009,Editorial spreadsheet,Founder,Founder,82.6,No,None
+CLS-037,FR-005,Editorial spreadsheet,Founder,Founder,73.7,No,None
+CLS-038,FR-003,Nomination form,Founder,Executive,56.7,Yes,Ambiguous role
+CLS-039,FR-011,Company database,Company,Company,69.0,Yes,Weak source text
+CLS-040,FR-011,Nomination form,Creator,Creator,68.7,Yes,Duplicate entity
+CLS-041,FR-008,Public profile,Investor,Investor,72.8,No,None
+CLS-042,FR-007,Public profile,Founder,Founder,94.3,No,None
+CLS-043,FR-008,Public profile,Founder,Founder,72.0,Yes,Weak source text
+CLS-044,FR-004,Nomination form,Founder,Founder,77.8,No,None
+CLS-045,FR-007,Company database,Company,Company,73.3,No,None
+CLS-046,FR-010,Company database,Institution,Institution,92.6,No,None
+CLS-047,FR-006,Company database,Executive,Executive,87.7,No,None
+CLS-048,FR-009,Public profile,Investor,Investor,81.9,No,None
+CLS-049,FR-006,Nomination form,Company,Company,74.3,No,None
+CLS-050,FR-001,Research note,Executive,Executive,49.1,Yes,Weak source text
+CLS-051,FR-010,Editorial spreadsheet,Creator,Creator,54.9,Yes,Category overlap
+CLS-052,FR-012,Editorial spreadsheet,Company,Company,67.1,Yes,Weak source text
+CLS-053,FR-012,Editorial spreadsheet,Institution,Institution,67.9,Yes,Duplicate entity
+CLS-054,FR-012,Nomination form,Executive,Creator,61.9,Yes,Ambiguous role
+CLS-055,FR-004,Company database,Executive,Executive,60.1,Yes,Ambiguous role
+CLS-056,FR-012,Editorial spreadsheet,Founder,Founder,70.7,Yes,Weak source text
+CLS-057,FR-009,Editorial spreadsheet,Creator,Creator,73.5,No,None
+CLS-058,FR-008,Public profile,Founder,Founder,50.6,Yes,Weak source text
+CLS-059,FR-005,Public profile,Executive,Executive,84.6,No,None
+CLS-060,FR-001,Editorial spreadsheet,Creator,Creator,58.9,Yes,Weak source text
+CLS-061,FR-003,Research note,Executive,Executive,68.5,Yes,Duplicate entity
+CLS-062,FR-001,Editorial spreadsheet,Executive,Executive,91.8,No,None
+CLS-063,FR-003,Public profile,Investor,Investor,81.5,No,None
+CLS-064,FR-005,Research note,Institution,Institution,53.1,Yes,Category overlap
+CLS-065,FR-003,Public profile,Executive,Executive,74.8,No,None
+CLS-066,FR-008,Public profile,Institution,Institution,79.8,No,None
+CLS-067,FR-003,Editorial spreadsheet,Institution,Institution,88.7,No,None
+CLS-068,FR-011,Company database,Founder,Founder,36,Yes,Ambiguous role
+CLS-069,FR-003,Public profile,Founder,Founder,86.4,No,None
+CLS-070,FR-006,Nomination form,Creator,Creator,87.5,No,None
+CLS-071,FR-011,Nomination form,Executive,Executive,68.2,Yes,Weak source text
+CLS-072,FR-006,Editorial spreadsheet,Company,Company,52.2,Yes,Category overlap
+CLS-073,FR-009,Editorial spreadsheet,Institution,Institution,77.7,No,None
+CLS-074,FR-008,Research note,Company,Company,59.3,Yes,Duplicate entity
+CLS-075,FR-003,Nomination form,Creator,Creator,66.7,Yes,Category overlap
+CLS-076,FR-001,Nomination form,Investor,Investor,64.1,Yes,Category overlap
+CLS-077,FR-005,Editorial spreadsheet,Executive,Executive,96.5,No,None
+CLS-078,FR-001,Public profile,Executive,Executive,76.8,No,None
+CLS-079,FR-007,Research note,Investor,Investor,68.8,Yes,Weak source text
+CLS-080,FR-002,Editorial spreadsheet,Founder,Founder,44.6,Yes,Category overlap
+CLS-081,FR-009,Nomination form,Investor,Investor,88.6,No,None
+CLS-082,FR-011,Editorial spreadsheet,Investor,Investor,82.8,No,None
+CLS-083,FR-011,Research note,Institution,Creator,57.7,Yes,Weak source text
+CLS-084,FR-010,Research note,Company,Company,70.6,Yes,Category overlap
+CLS-085,FR-005,Nomination form,Creator,Creator,36,Yes,Weak source text
+CLS-086,FR-011,Company database,Institution,Institution,65.5,Yes,Duplicate entity
+CLS-087,FR-009,Editorial spreadsheet,Investor,Investor,61.5,Yes,Duplicate entity
+CLS-088,FR-007,Nomination form,Founder,Founder,91.5,No,None
+CLS-089,FR-009,Public profile,Institution,Founder,37.4,Yes,Weak source text
+CLS-090,FR-001,Research note,Founder,Founder,84.0,No,None
+CLS-091,FR-012,Company database,Company,Company,89.7,No,None
+CLS-092,FR-008,Nomination form,Company,Company,73.3,No,None
+CLS-093,FR-012,Editorial spreadsheet,Investor,Investor,91.4,No,None
+CLS-094,FR-004,Research note,Institution,Institution,72.2,No,None
+CLS-095,FR-007,Company database,Company,Company,79.1,No,None
+CLS-096,FR-012,Editorial spreadsheet,Institution,Institution,72.3,No,None
+CLS-097,FR-008,Nomination form,Founder,Founder,82.9,No,None
+CLS-098,FR-011,Editorial spreadsheet,Executive,Executive,62.7,Yes,Category overlap
+CLS-099,FR-011,Public profile,Investor,Investor,57.8,Yes,Ambiguous role
+CLS-100,FR-009,Editorial spreadsheet,Institution,Institution,94.0,No,None
+CLS-101,FR-009,Company database,Creator,Creator,75.1,No,None
+CLS-102,FR-010,Nomination form,Founder,Founder,75.0,No,None
+CLS-103,FR-007,Company database,Investor,Investor,68.8,Yes,Category overlap
+CLS-104,FR-011,Research note,Creator,Creator,93.2,No,None
+CLS-105,FR-004,Nomination form,Institution,Institution,84.3,No,None
+CLS-106,FR-004,Editorial spreadsheet,Company,Founder,47.0,Yes,Category overlap
+CLS-107,FR-011,Editorial spreadsheet,Company,Company,89.2,No,None
+CLS-108,FR-012,Public profile,Creator,Creator,36,Yes,Ambiguous role
+CLS-109,FR-011,Company database,Creator,Creator,79.0,No,None
+CLS-110,FR-003,Nomination form,Institution,Institution,65.6,Yes,Ambiguous role
+CLS-111,FR-005,Nomination form,Founder,Founder,89.1,No,None
+CLS-112,FR-002,Editorial spreadsheet,Executive,Executive,74.9,No,None
+CLS-113,FR-009,Nomination form,Investor,Investor,62.9,Yes,Weak source text
+CLS-114,FR-007,Editorial spreadsheet,Investor,Investor,81.2,No,None
+CLS-115,FR-009,Nomination form,Founder,Founder,88.6,No,None
+CLS-116,FR-003,Company database,Investor,Investor,56.1,Yes,Duplicate entity
+CLS-117,FR-008,Public profile,Executive,Executive,68.5,Yes,Category overlap
+CLS-118,FR-011,Public profile,Company,Company,76.7,No,None
+CLS-119,FR-012,Company database,Institution,Institution,66.1,Yes,Weak source text
+CLS-120,FR-002,Company database,Company,Company,85.1,No,None
+CLS-121,FR-012,Research note,Founder,Founder,55.1,Yes,Weak source text
+CLS-122,FR-004,Editorial spreadsheet,Creator,Creator,72.1,No,None
+CLS-123,FR-001,Research note,Creator,Creator,78.1,No,None
+CLS-124,FR-011,Public profile,Institution,Institution,82.6,No,None
+CLS-125,FR-007,Company database,Executive,Executive,62.6,Yes,Duplicate entity
+CLS-126,FR-006,Company database,Executive,Executive,57.8,Yes,Duplicate entity
+CLS-127,FR-009,Nomination form,Investor,Investor,62.9,Yes,Ambiguous role
+CLS-128,FR-006,Editorial spreadsheet,Institution,Institution,65.3,Yes,Category overlap
+CLS-129,FR-008,Nomination form,Founder,Founder,80.3,No,None
+CLS-130,FR-012,Editorial spreadsheet,Company,Company,92.8,No,None
+CLS-131,FR-002,Public profile,Company,Company,60.0,Yes,Category overlap
+CLS-132,FR-010,Editorial spreadsheet,Investor,Investor,59.1,Yes,Ambiguous role
+CLS-133,FR-011,Editorial spreadsheet,Founder,Founder,90.0,No,None
+CLS-134,FR-007,Research note,Investor,Investor,62.4,Yes,Duplicate entity
+CLS-135,FR-008,Nomination form,Creator,Creator,70.3,Yes,Category overlap
+CLS-136,FR-003,Company database,Founder,Founder,71.9,Yes,Category overlap
+CLS-137,FR-008,Company database,Founder,Founder,89.4,No,None
+CLS-138,FR-010,Editorial spreadsheet,Institution,Institution,82.7,No,None
+CLS-139,FR-006,Nomination form,Company,Company,64.5,Yes,Category overlap
+CLS-140,FR-005,Research note,Creator,Creator,54.3,Yes,Duplicate entity
+CLS-141,FR-004,Public profile,Founder,Founder,82.8,No,None
+CLS-142,FR-012,Nomination form,Creator,Company,49.1,Yes,Weak source text
+CLS-143,FR-011,Company database,Founder,Founder,92.5,No,None
+CLS-144,FR-008,Company database,Founder,Founder,82.3,No,None
+CLS-145,FR-009,Editorial spreadsheet,Institution,Institution,78.5,No,None
+CLS-146,FR-001,Company database,Institution,Institution,57.5,Yes,Duplicate entity
+CLS-147,FR-007,Editorial spreadsheet,Founder,Founder,85.6,No,None
+CLS-148,FR-008,Nomination form,Creator,Creator,85.3,No,None
+CLS-149,FR-002,Nomination form,Founder,Founder,75.3,No,None
+CLS-150,FR-011,Company database,Creator,Creator,76.7,No,None
+CLS-151,FR-011,Nomination form,Executive,Executive,87.4,No,None
+CLS-152,FR-012,Research note,Creator,Creator,86.4,No,None
+CLS-153,FR-007,Company database,Executive,Executive,87.9,No,None
+CLS-154,FR-003,Research note,Institution,Institution,71.7,Yes,Category overlap
+CLS-155,FR-010,Company database,Institution,Institution,91.1,No,None
+CLS-156,FR-006,Nomination form,Founder,Founder,63.0,Yes,Weak source text
+CLS-157,FR-004,Company database,Company,Company,83.6,No,None
+CLS-158,FR-007,Public profile,Executive,Executive,91.8,No,None
+CLS-159,FR-006,Company database,Founder,Founder,78.7,No,None
+CLS-160,FR-002,Editorial spreadsheet,Executive,Executive,77.0,No,None
+CLS-161,FR-005,Editorial spreadsheet,Institution,Institution,64.3,Yes,Duplicate entity
+CLS-162,FR-005,Public profile,Executive,Executive,66.1,Yes,Category overlap
+CLS-163,FR-010,Research note,Institution,Institution,65.5,Yes,Ambiguous role
+CLS-164,FR-004,Nomination form,Executive,Executive,72.7,No,None
+CLS-165,FR-001,Research note,Institution,Institution,77.0,No,None
+CLS-166,FR-006,Editorial spreadsheet,Founder,Founder,84.8,No,None
+CLS-167,FR-011,Public profile,Executive,Executive,94.7,No,None
+CLS-168,FR-003,Research note,Creator,Executive,56.4,Yes,Ambiguous role
+CLS-169,FR-008,Research note,Creator,Creator,61.1,Yes,Category overlap
+CLS-170,FR-012,Research note,Creator,Creator,78.2,No,None
+CLS-171,FR-004,Nomination form,Company,Company,74.4,No,None
+CLS-172,FR-009,Research note,Investor,Investor,53.8,Yes,Duplicate entity
+CLS-173,FR-003,Public profile,Executive,Executive,72.5,No,None
+CLS-174,FR-002,Public profile,Founder,Founder,78.7,No,None
+CLS-175,FR-002,Company database,Executive,Executive,86.9,No,None
+CLS-176,FR-012,Company database,Executive,Executive,53.5,Yes,Duplicate entity
+CLS-177,FR-004,Public profile,Creator,Creator,54.0,Yes,Duplicate entity
+CLS-178,FR-002,Company database,Founder,Founder,75.6,No,None
+CLS-179,FR-006,Nomination form,Investor,Investor,38.1,Yes,Ambiguous role
+CLS-180,FR-003,Research note,Institution,Institution,68.6,Yes,Ambiguous role

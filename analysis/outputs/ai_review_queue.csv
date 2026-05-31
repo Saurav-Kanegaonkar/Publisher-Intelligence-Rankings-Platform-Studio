@@ -1,0 +1,41 @@
+case_id,franchise_id,input_type,actual_label,predicted_label,confidence_pct,needs_human_review,failure_mode
+CLS-068,FR-011,Company database,Founder,Founder,36,Yes,Ambiguous role
+CLS-085,FR-005,Nomination form,Creator,Creator,36,Yes,Weak source text
+CLS-108,FR-012,Public profile,Creator,Creator,36,Yes,Ambiguous role
+CLS-089,FR-009,Public profile,Institution,Founder,37.4,Yes,Weak source text
+CLS-179,FR-006,Nomination form,Investor,Investor,38.1,Yes,Ambiguous role
+CLS-015,FR-009,Nomination form,Creator,Company,42.4,Yes,Category overlap
+CLS-080,FR-002,Editorial spreadsheet,Founder,Founder,44.6,Yes,Category overlap
+CLS-106,FR-004,Editorial spreadsheet,Company,Founder,47.0,Yes,Category overlap
+CLS-050,FR-001,Research note,Executive,Executive,49.1,Yes,Weak source text
+CLS-142,FR-012,Nomination form,Creator,Company,49.1,Yes,Weak source text
+CLS-058,FR-008,Public profile,Founder,Founder,50.6,Yes,Weak source text
+CLS-072,FR-006,Editorial spreadsheet,Company,Company,52.2,Yes,Category overlap
+CLS-064,FR-005,Research note,Institution,Institution,53.1,Yes,Category overlap
+CLS-176,FR-012,Company database,Executive,Executive,53.5,Yes,Duplicate entity
+CLS-172,FR-009,Research note,Investor,Investor,53.8,Yes,Duplicate entity
+CLS-177,FR-004,Public profile,Creator,Creator,54.0,Yes,Duplicate entity
+CLS-140,FR-005,Research note,Creator,Creator,54.3,Yes,Duplicate entity
+CLS-051,FR-010,Editorial spreadsheet,Creator,Creator,54.9,Yes,Category overlap
+CLS-121,FR-012,Research note,Founder,Founder,55.1,Yes,Weak source text
+CLS-009,FR-009,Public profile,Founder,Institution,55.3,Yes,Duplicate entity
+CLS-116,FR-003,Company database,Investor,Investor,56.1,Yes,Duplicate entity
+CLS-168,FR-003,Research note,Creator,Executive,56.4,Yes,Ambiguous role
+CLS-038,FR-003,Nomination form,Founder,Executive,56.7,Yes,Ambiguous role
+CLS-146,FR-001,Company database,Institution,Institution,57.5,Yes,Duplicate entity
+CLS-083,FR-011,Research note,Institution,Creator,57.7,Yes,Weak source text
+CLS-099,FR-011,Public profile,Investor,Investor,57.8,Yes,Ambiguous role
+CLS-126,FR-006,Company database,Executive,Executive,57.8,Yes,Duplicate entity
+CLS-060,FR-001,Editorial spreadsheet,Creator,Creator,58.9,Yes,Weak source text
+CLS-132,FR-010,Editorial spreadsheet,Investor,Investor,59.1,Yes,Ambiguous role
+CLS-013,FR-004,Editorial spreadsheet,Creator,Company,59.3,Yes,Ambiguous role
+CLS-074,FR-008,Research note,Company,Company,59.3,Yes,Duplicate entity
+CLS-131,FR-002,Public profile,Company,Company,60.0,Yes,Category overlap
+CLS-055,FR-004,Company database,Executive,Executive,60.1,Yes,Ambiguous role
+CLS-169,FR-008,Research note,Creator,Creator,61.1,Yes,Category overlap
+CLS-005,FR-001,Public profile,Investor,Investor,61.2,Yes,Category overlap
+CLS-087,FR-009,Editorial spreadsheet,Investor,Investor,61.5,Yes,Duplicate entity
+CLS-054,FR-012,Nomination form,Executive,Creator,61.9,Yes,Ambiguous role
+CLS-134,FR-007,Research note,Investor,Investor,62.4,Yes,Duplicate entity
+CLS-125,FR-007,Company database,Executive,Executive,62.6,Yes,Duplicate entity
+CLS-098,FR-011,Editorial spreadsheet,Executive,Executive,62.7,Yes,Category overlap

@@ -1,0 +1,31 @@
+package_id,franchise_id,package_name,commercial_motion,buyer,revenue_potential_score,sales_fit_score,implementation_effort_score,readiness_score,primary_gap
+PKG-001,FR-009,Luxury Licensed list data,Data licensing,Data licensing buyer,65,78,33,63,Methodology explainer
+PKG-002,FR-007,Sports business Regional expansion bundle,International licensing,Data licensing buyer,61,65,53,76,Rights clearance
+PKG-003,FR-003,Creators Regional expansion bundle,International licensing,Data licensing buyer,60,75,37,59,Schema coverage
+PKG-004,FR-010,Personal finance Enterprise ranking feed,Enterprise subscription,Internal sales team,66,64,50,72,Pricing model
+PKG-005,FR-010,Personal finance Regional expansion bundle,International licensing,Agency partner,51,69,59,72,Schema coverage
+PKG-006,FR-006,Education Licensed list data,Data licensing,Recognized honoree,77,94,47,70,Pricing model
+PKG-007,FR-002,Entrepreneurship Regional expansion bundle,International licensing,Recognized honoree,56,67,51,70,Methodology explainer
+PKG-008,FR-006,Education Sales-ready methodology packet,Sales enablement,Agency partner,50,94,37,64,Methodology explainer
+PKG-009,FR-002,Entrepreneurship Vertical intelligence brief,Subscription,Internal sales team,72,71,39,72,API delivery
+PKG-010,FR-002,Entrepreneurship Vertical intelligence brief,Subscription,Internal sales team,71,65,37,74,Pricing model
+PKG-011,FR-004,Leadership Accolade verification portal,Licensing workflow,Agency partner,79,67,55,73,Rights clearance
+PKG-012,FR-005,Careers Vertical intelligence brief,Subscription,Recognized honoree,69,81,44,72,Methodology explainer
+PKG-013,FR-004,Leadership Sales-ready methodology packet,Sales enablement,Data licensing buyer,57,96,35,73,Pricing model
+PKG-014,FR-007,Sports business Licensed list data,Data licensing,Data licensing buyer,73,73,36,73,Methodology explainer
+PKG-015,FR-011,Healthcare business Accolade verification portal,Licensing workflow,Data licensing buyer,89,78,68,59,Sales collateral
+PKG-016,FR-012,Sustainability Vertical intelligence brief,Subscription,Agency partner,78,70,40,75,Pricing model
+PKG-017,FR-007,Sports business Vertical intelligence brief,Subscription,Agency partner,61,87,42,74,API delivery
+PKG-018,FR-009,Luxury Enterprise ranking feed,Enterprise subscription,Agency partner,79,73,63,67,Rights clearance
+PKG-019,FR-003,Creators Sales-ready methodology packet,Sales enablement,Enterprise strategy team,76,94,41,80,Sales collateral
+PKG-020,FR-008,AI and innovation Sales-ready methodology packet,Sales enablement,Internal sales team,51,73,18,72,Schema coverage
+PKG-021,FR-011,Healthcare business Vertical intelligence brief,Subscription,Recognized honoree,71,67,24,66,API delivery
+PKG-022,FR-001,Wealth Vertical intelligence brief,Subscription,Recognized honoree,68,84,38,75,Schema coverage
+PKG-023,FR-002,Entrepreneurship Regional expansion bundle,International licensing,Internal sales team,43,64,39,81,API delivery
+PKG-024,FR-009,Luxury Regional expansion bundle,International licensing,Internal sales team,51,67,38,69,Sales collateral
+PKG-025,FR-009,Luxury Enterprise ranking feed,Enterprise subscription,Data licensing buyer,81,76,58,68,Methodology explainer
+PKG-026,FR-003,Creators Licensed list data,Data licensing,Recognized honoree,83,71,39,72,Schema coverage
+PKG-027,FR-006,Education Vertical intelligence brief,Subscription,Internal sales team,79,88,40,62,Schema coverage
+PKG-028,FR-002,Entrepreneurship Vertical intelligence brief,Subscription,Data licensing buyer,76,77,54,84,API delivery
+PKG-029,FR-003,Creators Vertical intelligence brief,Subscription,Data licensing buyer,75,73,48,78,Methodology explainer
+PKG-030,FR-007,Sports business Enterprise ranking feed,Enterprise subscription,Data licensing buyer,71,62,53,60,Schema coverage

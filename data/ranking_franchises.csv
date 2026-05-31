@@ -1,0 +1,13 @@
+franchise_id,franchise_name,vertical,geography,maturity,sales_demand_score,data_readiness_score,methodology_trust_score,methodology_complexity,annual_launches,workflow_cycle_days,manual_research_hours,licensed_data_requests_qtr,data_rights_status,next_release
+FR-001,Wealth intelligence franchise,Wealth,Global,Mature,92,81,88,65,11,62,232,42,Clear,Q1 2027
+FR-002,Entrepreneurship intelligence franchise,Entrepreneurship,Global,Mature,86,78,85,65,10,49,225,27,Clear,Q3 2026
+FR-003,Creators intelligence franchise,Creators,United States,Growth,78,67,77,71,9,83,393,28,Review,Q3 2026
+FR-004,Leadership intelligence franchise,Leadership,Global,Mature,84,74,83,60,8,67,323,24,Review,Q4 2026
+FR-005,Careers intelligence franchise,Careers,United States,Scale,89,70,76,71,6,89,423,29,Review,Q3 2026
+FR-006,Education intelligence franchise,Education,United States,Scale,80,62,71,68,7,92,358,27,Mixed,Q3 2026
+FR-007,Sports business intelligence franchise,Sports business,Global,Scale,82,73,80,81,5,81,232,28,Review,Q1 2027
+FR-008,AI and innovation intelligence franchise,AI and innovation,Global,Growth,91,58,74,74,3,87,294,18,Clear,Q3 2026
+FR-009,Luxury intelligence franchise,Luxury,Global,Emerging,74,61,70,67,5,92,382,19,Clear,Q1 2027
+FR-010,Personal finance intelligence franchise,Personal finance,United States,Scale,87,69,79,71,4,111,301,26,Mixed,Q1 2027
+FR-011,Healthcare business intelligence franchise,Healthcare business,United States,Emerging,71,55,66,73,11,96,339,24,Mixed,Q3 2026
+FR-012,Sustainability intelligence franchise,Sustainability,Global,Growth,76,57,73,67,5,62,368,15,Review,Q4 2026

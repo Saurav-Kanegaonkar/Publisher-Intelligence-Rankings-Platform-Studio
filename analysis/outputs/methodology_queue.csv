@@ -1,0 +1,41 @@
+franchise_id,control_name,control_group,completeness_pct,methodology_drift_score,owner,release_blocker,fix_priority_score
+FR-011,entity legal name,Canonical ranking schema,49,54,Editorial,Yes,52.4
+FR-011,geography,Canonical ranking schema,43,44,Data Platform,Yes,51.2
+FR-011,publish date,Canonical ranking schema,42,39,Research Ops,Yes,49.5
+FR-011,researcher attestation,Canonical ranking schema,42,36,Research Ops,Yes,48.1
+FR-006,scoring source date,Rights and provenance,42,33,Research Ops,Yes,46.8
+FR-012,scoring source date,Rights and provenance,42,33,Product,Yes,46.8
+FR-011,public profile url,Canonical ranking schema,42,31,Research Ops,Yes,45.9
+FR-011,editorial review flag,Canonical ranking schema,47,35,Research Ops,Yes,44.9
+FR-012,geography,Canonical ranking schema,43,30,Research Ops,Yes,44.9
+FR-012,category taxonomy,Canonical ranking schema,46,33,Data Platform,Yes,44.6
+FR-006,rights status,Rights and provenance,42,27,Editorial,Yes,44.1
+FR-011,methodology version,Canonical ranking schema,49,35,Product,Yes,43.8
+FR-009,methodology version,Canonical ranking schema,47,32,Product,Yes,43.6
+FR-012,researcher attestation,Canonical ranking schema,50,34,Product,Yes,42.8
+FR-006,methodology version,Canonical ranking schema,61,47,Product,Yes,42.6
+FR-008,editorial review flag,Canonical ranking schema,55,39,Product,Yes,42.3
+FR-008,researcher attestation,Canonical ranking schema,42,23,Editorial,Yes,42.2
+FR-009,list rank,Canonical ranking schema,52,34,Product,Yes,41.7
+FR-011,scoring source date,Rights and provenance,45,25,Research Ops,Yes,41.5
+FR-008,category taxonomy,Canonical ranking schema,52,33,Data Platform,Yes,41.2
+FR-011,category taxonomy,Canonical ranking schema,52,33,Research Ops,Yes,41.2
+FR-006,editorial review flag,Canonical ranking schema,54,35,Editorial,Yes,41.0
+FR-008,scoring input,Canonical ranking schema,52,32,Editorial,Yes,40.8
+FR-009,public profile url,Canonical ranking schema,49,28,Data Platform,Yes,40.6
+FR-009,category taxonomy,Canonical ranking schema,45,23,Data Platform,Yes,40.6
+FR-012,rights status,Rights and provenance,44,21,Editorial,Yes,40.3
+FR-009,scoring input,Canonical ranking schema,43,19,Data Platform,Yes,39.9
+FR-011,rights status,Rights and provenance,43,19,Data Platform,Yes,39.9
+FR-006,category taxonomy,Canonical ranking schema,61,40,Data Platform,Yes,39.5
+FR-003,publish date,Canonical ranking schema,52,27,Research Ops,Yes,38.6
+FR-010,scoring input,Canonical ranking schema,43,16,Data Platform,Yes,38.6
+FR-008,public profile url,Canonical ranking schema,43,15,Research Ops,Yes,38.1
+FR-008,scoring source date,Rights and provenance,57,32,Data Platform,Yes,38.1
+FR-011,scoring input,Canonical ranking schema,60,35,Editorial,Yes,37.8
+FR-003,entity legal name,Canonical ranking schema,58,32,Editorial,Yes,37.5
+FR-003,public profile url,Canonical ranking schema,58,32,Data Platform,Yes,37.5
+FR-012,methodology version,Canonical ranking schema,55,28,Editorial,Yes,37.4
+FR-009,researcher attestation,Canonical ranking schema,52,24,Data Platform,Yes,37.2
+FR-005,scoring input,Canonical ranking schema,58,31,Editorial,Yes,37.1
+FR-009,editorial review flag,Canonical ranking schema,56,27,Research Ops,Yes,36.4
